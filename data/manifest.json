@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 07:18 UTC",
+ "updated": "2026-11-29 17:45 UTC",
  "channels": [
   {
    "username": "schematicslaptop",
@@ -12,10 +12,10 @@
   {
    "username": "biosarchive",
    "title": "BIOS ARCHIVE | BIOS |Laptop Firmware & Tools",
-   "count": 27184,
+   "count": 27188,
    "complete": true,
    "file": "data/biosarchive.json",
-   "v": 31054
+   "v": 31058
   },
   {
    "username": "iranianRefix",
