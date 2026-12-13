@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-12 14:43 UTC",
+ "updated": "2026-12-13 05:56 UTC",
  "channels": [
   {
    "username": "schematicslaptop",
    "title": "schematics|boardviews| ARCHIVE 💻 💻",
-   "count": 17114,
+   "count": 17115,
    "complete": true,
    "file": "data/schematicslaptop.json",
-   "v": 18765
+   "v": 18766
   },
   {
    "username": "biosarchive",
    "title": "BIOS ARCHIVE | BIOS |Laptop Firmware & Tools",
-   "count": 27233,
+   "count": 27234,
    "complete": true,
    "file": "data/biosarchive.json",
-   "v": 31131
+   "v": 31132
   },
   {
    "username": "iranianRefix",
